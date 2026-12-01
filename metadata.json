@@ -1,0 +1,6 @@
+{
+  "name": "BRAIN RUSH",
+  "description": "Fast-paced bilingual (English & Arabic) 60-second brain puzzle game featuring original visual logic, spatial rotation, cipher math, and daily challenges.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
